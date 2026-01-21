@@ -1,0 +1,82 @@
+.dashboard-container {
+  width: 90%;
+  margin: 40px auto;
+}
+
+.dashboard-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+th {
+  background-color: #2563eb;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f4f8;
+}
+.add-student-btn-wrapper {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.add-student-btn {
+  padding: 10px 22px;
+  font-size: 15px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-student-btn:hover {
+  background-color: #1e40af;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.update-btn {
+  padding: 6px 14px;
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.update-btn:hover {
+  background-color: #1e4fd8;
+}
+
+.delete-btn {
+  padding: 6px 14px;
+  background-color: #dc2626;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.delete-btn:hover {
+  background-color: #b91c1c;
+}
+
